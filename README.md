@@ -1,6 +1,7 @@
 # Multimodal-Electric-Vehicle-Trip-Planning-
 
-Research repository accompanying the manuscript "Multimodal Electric Vehicle Trip Planning with Time Windows and En-Route Charging."
+Research repository accompanying the manuscript "Multimodal Electric Vehicle Trip Planning with Time Windows and Task Execution during
+Charging."
 
 This repository contains the code and the test instances.
 
